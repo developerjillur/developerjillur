@@ -1,4 +1,4 @@
-<img src="banner.png" alt="NexaLance: see your new site working before you pay. Rated 4.8 from 883 reviews." width="100%">
+<img src="banner.png" alt="NexaLance: web, AI automation and video. See your site work before you pay. 4.8 from 883 reviews, Fiverr Top Rated." width="100%">
 
 ### Hi, I'm Jillur Rahman
 
